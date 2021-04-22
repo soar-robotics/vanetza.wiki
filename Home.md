@@ -25,7 +25,7 @@ You can choose from three simple example V2X applications to run with _socktap_ 
 To see the allowed options of socktap, type:
 
     $./socktap --help
-![](help.png)
+[[https://github.com/soar-robotics/vanetza/blob/master/wiki/help.png]]
 
 For example;
 If you want to send cam messages, run the _ca_ applicaiton in two terminal, you can type in the
@@ -41,5 +41,6 @@ first terminal:
 Then, these two terminals can communicate each other. See here we denote a mac address for each application with `--mac-address`, because the router drops incoming packets with matching mac addresses (00:00:00:00:00:00 as default).
 
 With `--print-rx-cam` and `--print-tx-cam` options you can see received and generated cam messages, respectively.
-![](received.png)
-![](generated.png)
+
+[[https://github.com/soar-robotics/vanetza/blob/master/wiki/received.png]]
+[[https://github.com/soar-robotics/vanetza/blob/master/wiki/generated.png]]
